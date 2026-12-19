@@ -1,0 +1,100 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 332" width="960" height="332" role="img" aria-label="Delulu 5-Stage SHA-Checked Engineering Harness">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#4f5d75" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <marker id="arrow-accent" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5" fill="none" stroke="#bf4520" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <style>
+    .bg { fill: #f5f5f5; }
+    .frame { fill: #ececec; stroke: #bfc0c0; stroke-width: 1; }
+    .node { fill: #f5f5f5; stroke: #2d3142; stroke-width: 1.25; }
+    .node-focal { fill: #f4e6e0; stroke: #bf4520; stroke-width: 1.75; }
+    .rail { fill: #f5f5f5; stroke: #bfc0c0; stroke-width: 1; stroke-dasharray: 4 3; }
+    .eyebrow { font: 600 9px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.14em; fill: #5a6580; }
+    .eyebrow-accent { font: 700 9px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; letter-spacing: 0.14em; fill: #bf4520; }
+    .title { font: 600 20px Georgia, "Times New Roman", serif; fill: #2d3142; }
+    .subtitle { font: 400 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #4f5d75; }
+    .node-title { font: 600 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #2d3142; }
+    .node-title-accent { font: 700 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #bf4520; }
+    .node-sub { font: 400 10px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #4f5d75; }
+    .arrow-lbl { font: 500 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #5a6580; }
+    .arrow-lbl-accent { font: 600 9.5px ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; fill: #bf4520; }
+    .conn { fill: none; stroke: #4f5d75; stroke-width: 1.25; }
+    .conn-accent { fill: none; stroke: #bf4520; stroke-width: 1.4; }
+  </style>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="960" height="332" rx="6"/>
+  <rect class="frame" x="16" y="16" width="928" height="300" rx="4"/>
+
+  <!-- Header -->
+  <text class="eyebrow-accent" x="40" y="46">DELULU · SHA-CHECKED ENGINEERING HARNESS</text>
+  <text class="title" x="40" y="72">10x–100x search pressure, paired with SHA-checked 0-diff gates</text>
+  <text class="subtitle" x="40" y="92">Two modes: draft (grounded prompt) · run (5-stage verification loop; /delulu where supported)</text>
+  <line x1="40" y1="106" x2="920" y2="106" stroke="#bfc0c0" stroke-width="1"/>
+
+  <!-- Stage 0 -->
+  <rect class="node" x="40" y="128" width="152" height="92" rx="3"/>
+  <text class="eyebrow" x="52" y="148">STAGE 0</text>
+  <text class="node-title" x="52" y="168">Recon + Amdahl</text>
+  <text class="node-sub" x="52" y="186">real tests &amp; limits</text>
+  <text class="node-sub" x="52" y="200">cut branch · check</text>
+  <text class="node-sub" x="52" y="212">dominant layer</text>
+
+  <!-- Arrow 0 -> 1 -->
+  <line class="conn-accent" x1="192" y1="174" x2="222" y2="174" marker-end="url(#arrow-accent)"/>
+
+  <!-- Stage 1 (FOCAL NODE) -->
+  <rect class="node-focal" x="224" y="128" width="164" height="92" rx="3"/>
+  <text class="eyebrow-accent" x="236" y="148">STAGE 1 · LOCK</text>
+  <text class="node-title-accent" x="236" y="168">SHA Baseline Check</text>
+  <text class="node-sub" x="236" y="186">baseline_lock.py</text>
+  <text class="node-sub" x="236" y="200">baseline + golden</text>
+  <text class="node-sub" x="236" y="212">outside src/ first</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line class="conn" x1="388" y1="174" x2="418" y2="174" marker-end="url(#arrow)"/>
+
+  <!-- Stage 2 -->
+  <rect class="node" x="420" y="128" width="152" height="92" rx="3"/>
+  <text class="eyebrow" x="432" y="148">STAGE 2</text>
+  <text class="node-title" x="432" y="168">Profile &amp; Waves</text>
+  <text class="node-sub" x="432" y="186">measure → redesign</text>
+  <text class="node-sub" x="432" y="200">uncontended verify</text>
+  <text class="node-sub" x="432" y="212">0 diffs every wave</text>
+
+  <!-- Loopback arc on Stage 2 -->
+  <path class="conn" d="M 526 128 C 526 112, 466 112, 466 126" marker-end="url(#arrow)"/>
+  <text class="arrow-lbl" x="470" y="118">next wave</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line class="conn" x1="572" y1="174" x2="602" y2="174" marker-end="url(#arrow)"/>
+
+  <!-- Stage 3 -->
+  <rect class="node" x="604" y="128" width="144" height="92" rx="3"/>
+  <text class="eyebrow" x="616" y="148">STAGE 3</text>
+  <text class="node-title" x="616" y="168">Adversarial Audit</text>
+  <text class="node-sub" x="616" y="186">races · RSS · leaks</text>
+  <text class="node-sub" x="616" y="200">C buffers · mocks</text>
+  <text class="node-sub" x="616" y="212">try to break self</text>
+
+  <!-- Arrow 3 -> 4 -->
+  <line class="conn" x1="748" y1="174" x2="778" y2="174" marker-end="url(#arrow)"/>
+
+  <!-- Stage 4 -->
+  <rect class="node" x="780" y="128" width="140" height="92" rx="3"/>
+  <text class="eyebrow" x="792" y="148">STAGE 4</text>
+  <text class="node-title" x="792" y="168">Evidence &amp; Ceiling</text>
+  <text class="node-sub" x="792" y="186">audit_report.py</text>
+  <text class="node-sub" x="792" y="200">repro cmd + table</text>
+  <text class="node-sub" x="792" y="212">stop at remaining wall</text>
+
+  <!-- Bottom Hard Invariant Rail -->
+  <rect class="rail" x="40" y="244" width="880" height="52" rx="3"/>
+  <text class="eyebrow-accent" x="56" y="264">NON-NEGOTIABLE INVARIANT RAIL</text>
+  <text class="node-sub" x="56" y="282">SHA-256 drift check (verify in CI)  ·  0 output diffs  ·  Untouched test suite  ·  Finite RSS &amp; 0 zombie PIDs  ·  No script network I/O</text>
+</svg>

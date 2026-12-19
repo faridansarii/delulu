@@ -1,0 +1,32 @@
+{
+  "name": "delulu",
+  "displayName": "Delulu",
+  "version": "1.0.0",
+  "description": "Delusional prompting engineering harness for 10x-100x search targets with cooperative SHA-256 baseline drift checks, 0-diff invariants, Amdahl's Law pre-checks, and fail-closed audit gates.",
+  "author": {
+    "name": "Farid Ansari",
+    "url": "https://github.com/faridansarii"
+  },
+  "homepage": "https://github.com/faridansarii/delulu",
+  "repository": "https://github.com/faridansarii/delulu",
+  "license": "MIT",
+  "keywords": [
+    "delulu",
+    "delusional-prompting",
+    "be-delusional",
+    "performance",
+    "benchmark",
+    "proof-locked",
+    "0-diff",
+    "adversarial-audit"
+  ],
+  "category": "developer-tools",
+  "tags": [
+    "performance",
+    "benchmark",
+    "workflow",
+    "review",
+    "debugging"
+  ],
+  "skills": "./skills/"
+}

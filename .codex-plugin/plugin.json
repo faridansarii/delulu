@@ -1,0 +1,44 @@
+{
+  "name": "delulu",
+  "description": "Delusional prompting engineering harness for 10x-100x search targets with cooperative SHA-256 baseline drift checks, 0-diff invariants, Amdahl's Law pre-checks, and fail-closed audit gates.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Farid Ansari",
+    "url": "https://github.com/faridansarii"
+  },
+  "homepage": "https://github.com/faridansarii/delulu",
+  "repository": "https://github.com/faridansarii/delulu",
+  "license": "MIT",
+  "keywords": [
+    "delulu",
+    "delusional-prompting",
+    "be-delusional",
+    "performance",
+    "benchmark",
+    "proof-locked",
+    "0-diff",
+    "adversarial-audit"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Delulu",
+    "shortDescription": "SHA-checked 10x-100x engineering harness",
+    "longDescription": "Pair ambitious 10x-100x engineering search targets with explicit verification rails. Runs codebase recon + Amdahl's Law pre-check, records SHA-256 baseline/golden hashes for cooperative drift detection, iterates in profiled waves under 0-diff invariants, runs a structured self-audit, and reports the remaining structural ceiling (review lock hashes or verify in CI for untrusted runs).",
+    "developerName": "Farid Ansari",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/faridansarii/delulu",
+    "supportURL": "https://github.com/faridansarii/delulu/issues",
+    "privacyPolicyURL": "https://github.com/faridansarii/delulu/blob/main/PRIVACY.md",
+    "termsOfServiceURL": "https://github.com/faridansarii/delulu/blob/main/LICENSE",
+    "defaultPrompt": [
+      "/delulu draft make our ingestion pipeline 10x-100x faster with 0 output diffs",
+      "/delulu run profile and speed up this module with a SHA-locked golden snapshot",
+      "/delulu draft delete half of this legacy service without breaking any caller"
+    ],
+    "brandColor": "#bf4520"
+  }
+}
